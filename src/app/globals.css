@@ -1,0 +1,170 @@
+/* Estilos para el encabezado */
+.style1 {
+  background-color: #08627e;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Estilos para las secciones */
+.style2 {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fafafa;
+  border-radius: 8px;
+  box-shadow: 0 20px 50px rgba(255, 3, 3, 0.2);
+}
+
+/* Estilos para la lista de navegación */
+.list {
+  background-color: #248baa;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.list a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.list a:hover {
+  text-decoration: underline;
+}
+
+/* Estilos para los elementos con alineación izquierda */
+.left {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.left1 {
+  text-align: left;
+  font-size: 1.5em;
+  margin-bottom: 15px;
+}
+
+.left2 {
+  text-align: left;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+/* Estilo para la imagen principal (foto personal) */
+.first {
+  width: 200px;
+  height: auto;
+  margin: 10px 0;
+}
+
+/* Estilo para las imágenes de habilidades */
+.si {
+  width: 60px;
+  height: 60px;
+  margin-right: 10px;
+}
+
+/* Estilo para la tabla de proyectos */
+.sstyle {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.sstyle th, .sstyle td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.sstyle th {
+  background-color: #f4f4f4;
+}
+
+.button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input, form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form textarea {
+  height: 100px;
+}
+
+footer {
+  background-color: #248baa;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+footer a {
+  color: #ffffff;
+  text-decoration: none;
+}
+.footer_contact{
+  display: flex;
+  flex-direction: column;
+  padding: 82px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+h1, h2, h3 {
+  margin: 0 0 10px 0;
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+hr {
+  margin: 20px 0;
+  border: 0;
+  border-top: 1px solid #ccc;
+}
